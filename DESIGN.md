@@ -3,9 +3,9 @@
 > Bu dosya ekibinizin tasarım kararlarıdır. AI bu kararları okuyup uygular.
 > **Tur 2'den önce** Persona ve Ton'u mutlaka doldurun. Stil ayarlarında bir seçenek seçin ya da `AI seçsin` bırakın; o zaman AI personaya göre seçip nedenini söyler.
 
-**Grup:** TODO: grup adı ve üyeler
+**Grup:** Zero2One - Anıl Yılmaz
 
-**Brief:** TODO: seçtiğiniz brief dosyası (örn. `brief/02-ortak-kasa.md`). Liste: [brief/README.md](brief/README.md)
+**Brief:** `brief/02-ortak-kasa.md` (Ortak Kasa)
 
 ## 1. Persona
 
