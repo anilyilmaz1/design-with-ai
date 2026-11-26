@@ -222,4 +222,14 @@ Example:
   **Örnek:** `Per 3 Ara · 13:30` ilk sütunda, etkinlik adı ikinci sütunda.
 -->
 
-- _No team rules yet._
+- **Kural:** Özet metrik kartları ve durum panelleri üstte 420px'den fazla dikey yer kaplamamalıdır.
+  **Neden:** Finans ve masraf takibi uygulamalarında kullanıcı ekranı açtığında son işlem satırlarını kaydırmadan görmek ister; aksi halde ana liste ekran dışında kalır.
+  **Örnek:** `.tiles` ve `.duo` panellerinin iç boşluklarını `14px–16px` tutarak Harcama Kayıtları tablosunun ilk 3 satırını ilk bakışta görünür kıl.
+
+- **Kural:** `border-radius: 999px` (pill) yalnızca sayfadaki tek birincil CTA butonunda ve küçük filtre/durum etiketlerinde kullanılır; panel içi ikincil butonlarda kullanılmaz.
+  **Neden:** Tam genişlikte ve 999px yuvarlak ikincil butonlar birincil aksiyonla görsel hiyerarşiyi bozar ve kullanıcının gözünü dağıtır.
+  **Örnek:** Sağ detay panelindeki durum değiştirme butonunu `--radius-md` (12px) ve `.btn.ghost` stilinde tut.
+
+- **Kural:** `--text-3` yardımcı etiket rengi açık temada `#525a66`'dan açık, koyu temada `#9da4b0`'dan koyu olmamalıdır.
+  **Neden:** Soluk gri tarih ve alt açıklamalar özellikle koyu temada 4.5:1 kontrast sınırının altına düşerek okunabilirliği zedeler.
+  **Örnek:** `:root` içinde `--text-3: #525a66`, `[data-theme='dark']` içinde `--text-3: #9da4b0` tanımla.
